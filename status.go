@@ -15,7 +15,9 @@ type SysStatus struct {
 	DeviceName      string `json:"deviceName"`
 	SoftwareVersion string `json:"softwareVersion"`
 	SysTime         string `json:"sysTime"`
-	CPU             string `json:"cpu"`
+	// CPU usage in percentage. Return something like "30%"
+	CPU string `json:"cpu"`
+	// RAM usage in percentage. Return something like "60%"
 	RAM             string `json:"ram"`
 	HardwareVersion string `json:"hardwareVersion"`
 	SerialNumber    string `json:"serialNumber"`
